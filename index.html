@@ -1,0 +1,355 @@
+
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Black Crown Barbershop</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&family=Montserrat:wght@400;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- MENU -->
+
+    <header>
+
+        <nav class="navbar">
+
+            <a href="#inicio" class="logo">
+                BLACK CROWN
+            </a>
+
+            <button class="menu-toggle" id="menuToggle"
+                aria-label="Abrir menú"
+                aria-controls="menu"
+                aria-expanded="false">
+                ☰
+            </button>
+
+            <ul class="menu" id="menu">
+                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#nosotros">Nosotros</a></li>
+                <li><a href="#servicios">Servicios</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+            </ul>
+
+        </nav>
+
+    </header>
+
+
+    <!-- SECCION PRINCIPAL -->
+
+    <section class="hero" id="inicio">
+
+        <div class="hero-content">
+
+            <p class="subtitulo">BLACK CROWN BARBERSHOP</p>
+
+            <h1>El estilo define tu identidad</h1>
+
+            <p>
+                Precisión, carácter y elegancia en cada corte.
+                Descubre una experiencia diferente.
+            </p>
+
+            <button class="boton abrir-reserva">
+                Reservar cita
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <!-- NOSOTROS -->
+
+    <section class="nosotros" id="nosotros">
+
+        <p class="subtitulo">NUESTRA FILOSOFÍA</p>
+
+        <h2>Más que una barbería</h2>
+
+        <div class="linea"></div>
+
+        <p>
+            En Black Crown creemos que un buen corte es
+            una expresión de identidad. Combinamos técnicas
+            tradicionales con estilos modernos para ofrecerte
+            una experiencia única.
+        </p>
+
+    </section>
+
+
+    <!-- SERVICIOS -->
+
+    <section class="servicios" id="servicios">
+
+        <p class="subtitulo">CALIDAD Y PRECISIÓN</p>
+
+        <h2>Nuestros servicios</h2>
+
+        <div class="linea"></div>
+
+        <div class="tarjetas">
+
+
+            <!-- CORTE CLASICO -->
+
+            <article class="tarjeta">
+
+                <img src="images/corte.jpeg"
+                    alt="Corte clásico masculino"
+                    loading="lazy">
+
+                <div class="contenido">
+
+                    <h3>Corte clásico</h3>
+
+                    <p>Un estilo limpio, elegante y atemporal.</p>
+
+                    <span class="precio">$25</span>
+
+                    <button class="boton-secundario abrir-reserva"
+                        data-servicio="clasico">
+                        Reservar
+                    </button>
+
+                </div>
+
+            </article>
+
+
+            <!-- DEGRADADO -->
+
+            <article class="tarjeta">
+
+                <img src="images/degradado.jpeg"
+                    alt="Corte degradado moderno"
+                    loading="lazy">
+
+                <div class="contenido">
+
+                    <h3>Degradado</h3>
+
+                    <p>Un acabado moderno con máxima precisión.</p>
+
+                    <span class="precio">$30</span>
+
+                    <button class="boton-secundario abrir-reserva"
+                        data-servicio="degradado">
+                        Reservar
+                    </button>
+
+                </div>
+
+            </article>
+
+
+            <!-- BARBA -->
+
+            <article class="tarjeta">
+
+                <img src="images/barba.jpeg"
+                    alt="Arreglo profesional de barba"
+                    loading="lazy">
+
+                <div class="contenido">
+
+                    <h3>Arreglo de barba</h3>
+
+                    <p>Define tu imagen con un acabado profesional.</p>
+
+                    <span class="precio">$15</span>
+
+                    <button class="boton-secundario abrir-reserva"
+                        data-servicio="barba">
+                        Reservar
+                    </button>
+
+                </div>
+
+            </article>
+
+        </div>
+
+    </section>
+
+
+    <!-- CONTACTO -->
+
+    <section class="contacto" id="contacto">
+
+        <p class="subtitulo">TE ESPERAMOS</p>
+
+        <h2>Reserva tu próxima cita</h2>
+
+        <div class="linea"></div>
+
+        <div class="informacion">
+
+            <div>
+
+                <h3>Ubicación</h3>
+
+                <p>Tampa, Florida</p>
+
+            </div>
+
+            <div>
+
+                <h3>Horario</h3>
+
+                <p>Lunes a sábado</p>
+
+                <p>9:00 AM - 7:00 PM</p>
+
+            </div>
+
+            <div>
+
+                <h3>Reservaciones</h3>
+
+                <button class="boton abrir-reserva">
+                    Reservar ahora
+                </button>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- PIE DE PAGINA -->
+
+    <footer>
+
+        <h3>BLACK CROWN</h3>
+
+        <p>Estilo. Carácter. Precisión.</p>
+
+        <p>
+            © <span id="year"></span>
+            Black Crown Barbershop.
+        </p>
+
+    </footer>
+
+
+    <!-- VENTANA DE RESERVACIONES -->
+
+    <dialog class="modal" id="modalReserva">
+
+        <button class="cerrar" id="cerrarModal"
+            aria-label="Cerrar formulario">
+            ×
+        </button>
+
+        <h2>Reserva tu cita</h2>
+
+        <p class="aviso">
+            Formulario de demostración
+        </p>
+
+        <form id="formularioReserva">
+
+            <label for="nombre">Nombre completo</label>
+
+            <input type="text"
+                id="nombre"
+                placeholder="Tu nombre"
+                required>
+
+
+            <label for="telefono">Teléfono</label>
+
+            <input type="tel"
+                id="telefono"
+                placeholder="Tu teléfono"
+                required>
+
+
+            <label for="servicio">Servicio</label>
+
+            <select id="servicio" required>
+
+                <option value="">
+                    Seleccionar servicio
+                </option>
+
+                <option value="clasico">
+                    Corte clásico - $25
+                </option>
+
+                <option value="degradado">
+                    Degradado - $30
+                </option>
+
+                <option value="barba">
+                    Arreglo de barba - $15
+                </option>
+
+            </select>
+
+
+            <label for="fecha">Fecha</label>
+
+            <input type="date"
+                id="fecha"
+                required>
+
+
+            <label for="hora">Hora</label>
+
+            <select id="hora" required>
+
+                <option value="">Seleccionar hora</option>
+                <option value="09:00">9:00 AM</option>
+                <option value="10:00">10:00 AM</option>
+                <option value="11:00">11:00 AM</option>
+                <option value="12:00">12:00 PM</option>
+                <option value="13:00">1:00 PM</option>
+                <option value="14:00">2:00 PM</option>
+                <option value="15:00">3:00 PM</option>
+                <option value="16:00">4:00 PM</option>
+                <option value="17:00">5:00 PM</option>
+                <option value="18:00">6:00 PM</option>
+
+            </select>
+
+
+            <div class="total">
+
+                Total:
+
+                <span id="precioTotal">$0</span>
+
+            </div>
+
+
+            <button type="submit" class="boton">
+                Comprobar reserva
+            </button>
+
+            <p id="mensajeReserva" role="status"></p>
+
+        </form>
+
+    </dialog>
+
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
